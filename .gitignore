@@ -1,0 +1,29 @@
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.log
+.venv/
+venv/
+env/
+
+# Environment Variables
+.env
+
+# Terraform
+.terraform/
+*.tfstate
+
+# Build
+dist/
+build/
+
+# IDE
+.idea/
